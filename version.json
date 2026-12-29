@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "2.0.0",
+  "versionCode": 10,
+  "versionName": "2.0.1",
   "apkUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-Android.apk",
   "fallbackApkUrl": "https://raw.githubusercontent.com/dd34sz/zonlink-releases/main/ZonLink-Android.apk",
-  "notesTh": "ZonLink CarPlay OS v2.0: สแกน QR แล้วเด้งต่อจอทันที + โหมดปิดจอมือถือสไตล์ Apple CarPlay + ดึงนำทาง Google Maps & เพลง Spotify/YT Music สด",
-  "notesEn": "ZonLink CarPlay OS v2.0: Instant QR auto-connect + Screen-Off Apple CarPlay UI + Live Google Maps & Spotify/YT Music Bridge"
+  "notesTh": "ZonLink CarPlay OS v2.0.1: แก้ OTA เช็กอัปเดตทันทีไม่ติดแคช 5 นาที + สแกน QR เด้งต่อจอทันที + Apple CarPlay OS ปิดจอมือถือได้ + ดึง Google Maps & เพลงสด",
+  "notesEn": "ZonLink CarPlay OS v2.0.1: Zero-cache instant OTA + Instant QR auto-connect + Screen-Off Apple CarPlay UI + Live Google Maps & Music Bridge"
 }
