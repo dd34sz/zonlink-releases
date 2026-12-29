@@ -1,10 +1,10 @@
 {
-  "versionCode": 19,
-  "versionName": "3.0.0",
+  "versionCode": 20,
+  "versionName": "3.1.0",
   "apkUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-Android.apk",
   "fallbackApkUrl": "https://raw.githubusercontent.com/dd34sz/zonlink-releases/main/ZonLink-Android.apk",
   "ipaUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-iOS.ipa",
-  "releaseNotes": "v3.0.0 Zontes Thailand Edition: โฉมใหม่ดำมินิมอลขาวเงินสไตล์ Apple/Tesla + รูปรถจริงเต็มตาครบ 8 รุ่น 26 สีโรงงาน + ปุ่มคุมรถขนาดเท่ากันทุกปุ่ม + ฟีเจอร์ปรับตามรุ่น (Dual DVR 1080p เฉพาะรุ่นที่มีกล้องโรงงาน / ซ่อนปุ่มเบาะไฟฟ้าบน 703F) + สตูดิโอธีมจอ TFT + ตารางเช็กระยะศูนย์ Zontes + Popup แจ้งเตือนอัปเดตอัตโนมัติครั้งแรกที่เปิดแอป",
-  "notesTh": "v3.0.0 Zontes Thailand Edition: โฉมใหม่ดำมินิมอลขาวเงินสไตล์ Apple/Tesla + รูปรถจริงเต็มตาครบ 8 รุ่น 26 สีโรงงาน + ปุ่มคุมรถขนาดเท่ากันทุกปุ่ม + ฟีเจอร์ปรับตามรุ่น (Dual DVR 1080p / ซ่อนเบาะไฟฟ้าบน 703F) + สตูดิโอธีมจอ TFT + ตารางเช็กระยะศูนย์ Zontes + Popup แจ้งเตือนอัปเดตอัตโนมัติครั้งแรกที่เปิดแอป",
-  "notesEn": "v3.0.0 Zontes Thailand Edition: Apple/Tesla pitch-black & platinum minimal UI + Full-bleed real studio photos for all 8 Thailand models & 26 factory paint colors + Strictly uniform button sizing + Adaptive per-model features (Factory Dual DVR 1080p, 703F seat adaptation) + TFT Theme Studio + Official Zontes maintenance schedule + Automatic first-open OTA update popup"
+  "releaseNotes": "v3.1.0: เพิ่มระบบเช็กระยะ 2 รูปแบบ — (1) ตารางเช็กระยะ Official อิงคู่มือศูนย์ Zontes Thailand จริง (1,000 / 4,000 / 8,000 / 10,000 / 12,000 / 16,000 / 20,000 / 28,000 / 40,000 กม.) แยกรายการ [R] เปลี่ยนใหม่ / [I] ตรวจเช็ก / [T] ขันแน่น พร้อมปุ่มติ๊กบันทึกว่าทำแล้ว และ (2) โหมดกำหนดเอง (Custom) เพิ่ม-แก้ไข-ลบ-รีเซ็ตได้ทั้งแบบวนซ้ำทุก X กม. หรือระบุเลขไมล์เป้าหมาย",
+  "notesTh": "v3.1.0: ระบบเช็กระยะ 2 รูปแบบ — (1) คู่มือศูนย์ Official Zontes Thailand จริง (1,000–40,000 กม. แยก [R] เปลี่ยน / [I] เช็ก / [T] ขันแน่น + บันทึกเช็กแล้ว) และ (2) โหมดกำหนดเอง (Custom) เพิ่ม-แก้ไข-ลบ-รีเซ็ตได้อิสระ",
+  "notesEn": "v3.1.0: Dual-Mode Maintenance System — (1) Official Zontes Thailand Owner's Manual milestones (1,000–40,000 km with [R] Replace / [I] Inspect / [T] Tighten checklists + done log) and (2) Custom user-defined recurring or target-ODO reminders (Add/Edit/Delete/Reset)"
 }
