@@ -1,8 +1,10 @@
 {
-  "versionCode": 18,
-  "versionName": "2.8.0",
+  "versionCode": 19,
+  "versionName": "3.0.0",
   "apkUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-Android.apk",
   "fallbackApkUrl": "https://raw.githubusercontent.com/dd34sz/zonlink-releases/main/ZonLink-Android.apk",
-  "notesTh": "v2.8.0: รีแบรนด์ Zonlink ดีไซน์เรียบหรู + โลโก้ใหม่ + จัดระเบียบทุกแท็บให้โล่งและปุ่มสมส่วนขึ้น + แก้ปัญหาสตาร์ทรถแล้วไม่ต่อจออัตโนมัติ (หลุดซ็อกเก็ตเก่าใน 4 วิ + ต่อ Wi-Fi เงียบๆ อัตโนมัติ) + อัปเกรด YouTube บนจอรถให้ลื่น 30 FPS (GPU Canvas + 6-Frame FIFO) + อัปเกรดเกม ZonTurf ยึดเฉพาะเส้นถนนหลักไม่เข้าซอยเล็กและแสดงเฉพาะบนแอพมือถือ",
-  "notesEn": "v2.8.0: Minimal luxury Zonlink rebrand & new geometric logo + Decluttered collapsible tabs & balanced buttons + Instant bike-start auto-reconnect fix (4s dead-socket watchdog + silent WifiNetworkSuggestion) + Silky 30 FPS YouTube on TFT (GPU Canvas + 6-frame FIFO) + Main-Roads-Only phone-exclusive ZonTurf"
+  "ipaUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-iOS.ipa",
+  "releaseNotes": "v3.0.0 Zontes Thailand Edition: โฉมใหม่ดำมินิมอลขาวเงินสไตล์ Apple/Tesla + รูปรถจริงเต็มตาครบ 8 รุ่น 26 สีโรงงาน + ปุ่มคุมรถขนาดเท่ากันทุกปุ่ม + ฟีเจอร์ปรับตามรุ่น (Dual DVR 1080p เฉพาะรุ่นที่มีกล้องโรงงาน / ซ่อนปุ่มเบาะไฟฟ้าบน 703F) + สตูดิโอธีมจอ TFT + ตารางเช็กระยะศูนย์ Zontes + Popup แจ้งเตือนอัปเดตอัตโนมัติครั้งแรกที่เปิดแอป",
+  "notesTh": "v3.0.0 Zontes Thailand Edition: โฉมใหม่ดำมินิมอลขาวเงินสไตล์ Apple/Tesla + รูปรถจริงเต็มตาครบ 8 รุ่น 26 สีโรงงาน + ปุ่มคุมรถขนาดเท่ากันทุกปุ่ม + ฟีเจอร์ปรับตามรุ่น (Dual DVR 1080p / ซ่อนเบาะไฟฟ้าบน 703F) + สตูดิโอธีมจอ TFT + ตารางเช็กระยะศูนย์ Zontes + Popup แจ้งเตือนอัปเดตอัตโนมัติครั้งแรกที่เปิดแอป",
+  "notesEn": "v3.0.0 Zontes Thailand Edition: Apple/Tesla pitch-black & platinum minimal UI + Full-bleed real studio photos for all 8 Thailand models & 26 factory paint colors + Strictly uniform button sizing + Adaptive per-model features (Factory Dual DVR 1080p, 703F seat adaptation) + TFT Theme Studio + Official Zontes maintenance schedule + Automatic first-open OTA update popup"
 }
