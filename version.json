@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "2.2.0",
+  "versionCode": 13,
+  "versionName": "2.3.0",
   "apkUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-Android.apk",
   "fallbackApkUrl": "https://raw.githubusercontent.com/dd34sz/zonlink-releases/main/ZonLink-Android.apk",
-  "notesTh": "v2.2.0 Pro Rider: ธีม ขาว/ดำ/ออโต้ ทั้งแอพ + จัดหน้าจอเสมอกัน + ภาษาไทยใหม่ + จุดจอดรถ + หน้าปัดสด 4 แบบพร้อมใส่รูปพื้นหลังเอง + อ่าน OBD2 Bluetooth จริง + ต่อจออัตโนมัติเมื่อจับ Bluetooth รถ + บันทึกประวัติทริป",
-  "notesEn": "v2.2.0 Pro Rider: Light/Dark/Auto app theme + aligned UI + Parked Bike + 4 Live Clusters & Custom Photo + Real OBD2 Bluetooth + Bike BT Auto-Connect + Trip History"
+  "notesTh": "v2.3.0: แผนที่ลื่น 30 FPS เต็มจอ 100% + คืนปุ่มเพิ่ม/ลดเสียง + ดู YouTube 1 แตะ + ศูนย์แชท & สายเข้า (เลือกแอพเอง/โหมดส่วนตัว/อ่านออกเสียงเข้าหมวก) + อัลบั้มภาพ 5 รูปวนลูป + วิดเจ็ต/คุมตอนปิดจอ + ชื่อถนน/สภาพอากาศ/แบตมือถือ + เตือนเช็กระยะตามไมล์จริง",
+  "notesEn": "v2.3.0: 30 FPS 100% Full-Screen Map + Volume Keys Restored + 1-Tap YouTube Cast + Social & Calls Hub (Per-App Filter/Privacy/TTS) + 5-Photo Auto-Loop Album + Home Widget/Lock-Screen Controls + Street/Weather/Battery + Real-ODO Service Reminder"
 }
