@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "2.5.0",
+  "versionCode": 16,
+  "versionName": "2.6.0",
   "apkUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-Android.apk",
   "fallbackApkUrl": "https://raw.githubusercontent.com/dd34sz/zonlink-releases/main/ZonLink-Android.apk",
-  "notesTh": "v2.5.0: หน้าหลักใหม่ (แผนที่ 30 FPS + ช่องขวาบนอัลบั้ม 5 รูป/เด้งแชทอัตโนมัติ + เพลง) + แยกแอพเพลง/คลิปวิดีโออัตโนมัติ + หน้าแบ่งครึ่งแผนที่คู่ YouTube สดแบบไม่ตัดต่อจอ + โหมดขี่ยึดพื้นที่สไตล์ KYRO (ช่องหกเหลี่ยม + ปิดลูปยึดทั้งวง + 8 แรงค์)",
-  "notesEn": "v2.5.0: New Home Dashboard (30 FPS Map + 5-Photo/Auto-Chat + Media) + Auto Music/Video App Detection + Seamless Split Map & Live YouTube + KYRO-Style Territory Ride (Hex Claim + Closed-Loop Conquer + 8 Ranks)"
+  "notesTh": "v2.6.0: เปิดดูคลิป YouTube ส่งขึ้นจอรถโดยตรง (ไม่ต้องกดแชร์สกรีน/ไม่เด้งหน้าต่างบันทึกหน้าจอ! เลือกได้ทั้งแบบแบ่งครึ่งคู่แผนที่ หรือเต็มจอรถ พร้อมตัดเฉพาะตัวคลิป) + แผนที่อาณาเขตยึดพื้นที่สไตล์ KYRO สวยคลีนบนหน้าจอแอพมือถือพร้อมปุ่มซูม",
+  "notesEn": "v2.6.0: Zero-Screen-Share Native YouTube Video Player directly to bike TFT (Split Map+YT or Full TFT, auto-crops comments, NO MediaProjection popup!) + Clean Live Territory Map inside Phone App"
 }
