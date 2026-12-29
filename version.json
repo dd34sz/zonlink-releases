@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "2.7.0",
+  "versionCode": 18,
+  "versionName": "2.8.0",
   "apkUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-Android.apk",
   "fallbackApkUrl": "https://raw.githubusercontent.com/dd34sz/zonlink-releases/main/ZonLink-Android.apk",
-  "notesTh": "v2.7.0: เพิ่มหน้าจอเกมยึดพื้นที่ ZonTurf บนจอรถโดยตรง (แผนที่หกเหลี่ยมสด + แรงค์/พื้นที่/ลูป) + แยกแท็บ “ยึดโซน” ออกมาชัดเจนในแถบล่าง 5 แท็บ (หน้าแรก/นำทาง/รถของฉัน/ยึดโซน/ตั้งค่า) + เปลี่ยน YouTube เป็นโหมดเต็มจอรถโดยเฉพาะ (ไม่แยกจอ, ไม่แชร์สกรีน) + จัดหน้าแรกแอพมือถือใหม่เหลือ 3 การ์ดโล่งๆ ใช้งานง่ายขึ้นมาก",
-  "notesEn": "v2.7.0: Dedicated ZonTurf Territory Conquest TFT Screen + Standalone ZonTurf 5th Bottom Tab (Home/Nav/Bike/ZonTurf/Settings) + Dedicated Full-Screen Zero-Screen-Share YouTube Mode + Decluttered 3-Card Home Screen"
+  "notesTh": "v2.8.0: รีแบรนด์ Zonlink ดีไซน์เรียบหรู + โลโก้ใหม่ + จัดระเบียบทุกแท็บให้โล่งและปุ่มสมส่วนขึ้น + แก้ปัญหาสตาร์ทรถแล้วไม่ต่อจออัตโนมัติ (หลุดซ็อกเก็ตเก่าใน 4 วิ + ต่อ Wi-Fi เงียบๆ อัตโนมัติ) + อัปเกรด YouTube บนจอรถให้ลื่น 30 FPS (GPU Canvas + 6-Frame FIFO) + อัปเกรดเกม ZonTurf ยึดเฉพาะเส้นถนนหลักไม่เข้าซอยเล็กและแสดงเฉพาะบนแอพมือถือ",
+  "notesEn": "v2.8.0: Minimal luxury Zonlink rebrand & new geometric logo + Decluttered collapsible tabs & balanced buttons + Instant bike-start auto-reconnect fix (4s dead-socket watchdog + silent WifiNetworkSuggestion) + Silky 30 FPS YouTube on TFT (GPU Canvas + 6-frame FIFO) + Main-Roads-Only phone-exclusive ZonTurf"
 }
