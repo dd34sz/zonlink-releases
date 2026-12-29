@@ -1,0 +1,8 @@
+{
+  "versionCode": 7,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-Android.apk",
+  "fallbackApkUrl": "https://raw.githubusercontent.com/dd34sz/zonlink-releases/main/ZonLink-Android.apk",
+  "notesTh": "ระบบอัปเดตอัตโนมัติในแอพ (OTA) + ส่ง Google Maps แท้ขึ้นจอรถ + สแกน QR ออฟไลน์ความเร็วสูง",
+  "notesEn": "In-App OTA Auto-Update + Real Google Maps TFT cast + Fast offline ML Kit QR scanner"
+}

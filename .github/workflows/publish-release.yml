@@ -1,0 +1,30 @@
+name: Publish ZonLink Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout release binaries
+        uses: actions/checkout@v4
+
+      - name: Publish GitHub Release with direct APK
+        uses: softprops/action-gh-release@v2
+        with:
+          name: ZonLink 150X ${{ github.ref_name }}
+          body: |
+            ## ZonLink 150X (${{ github.ref_name }})
+            - **Direct Android APK (1-tap install, no zip, no login):**
+              https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-Android.apk
+            - Supports automatic In-App OTA updates from v1.6.0 onward (no uninstall needed).
+          files: |
+            ZonLink-Android.apk
+            version.json
+          make_latest: true
