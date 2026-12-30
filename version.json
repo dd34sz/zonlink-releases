@@ -1,12 +1,12 @@
 {
-  "versionCode": 30,
-  "versionName": "4.3.0",
+  "versionCode": 31,
+  "versionName": "4.3.1",
   "apkUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-Android.apk",
   "fallbackApkUrl": "https://raw.githubusercontent.com/dd34sz/zonlink-releases/main/ZonLink-Android.apk",
   "ipaUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-iOS.ipa",
   "backendApiUrl": "",
   "feedbackWebhookUrl": "",
-  "releaseNotes": "v4.3.0 Auto-Stop & Instant Auto-Reconnect + Real ODO: (1) แก้ระบบการเชื่อมต่อใหม่ทั้งหมด: เมื่อดับรถหรือไม่เจอสัญญาณจอรถ 5.5 วินาที แอปจะหยุดทำงานอัตโนมัติทันที (ไม่ค้าง ไม่กินแบต) และทันทีที่สตาร์ทรถใหม่ ระบบ BikeSignalWatcher + Bluetooth จะปลุกเชื่อมต่อให้อัตโนมัติในครั้งเดียว ไม่ต้องกดตัด/ต่อซ้ำหลายรอบ • (2) เพิ่มระบบเลขไมล์จริง: บวกเพิ่ม ODO อัตโนมัติตามระยะขี่จริงจาก GPS และรองรับอ่านไมล์จริงจาก ECU ผ่าน OBD2 PID 01A6 • (3) แสดงค่าแบต/หม้อน้ำ/ลมยางเป็น '—' ตามจริงเมื่อยังไม่ได้เสียบ OBD2/TPMS • (4) เพิ่มปุ่มลัดเปิด Zontes Smart 1 แตะสำหรับคำสั่งล็อก/เปิดเบาะ/ฝาถังที่เข้ารหัสจากโรงงาน Zontes",
-  "notesTh": "v4.3.0: หยุดทำงานอัตโนมัติเมื่อไม่เจอสัญญาณรถ & กลับมาเชื่อมต่อเองทันทีเมื่อสตาร์ทรถ (แก้ปัญหาต้องกดตัด/ต่อหลายรอบ) • บวกเลขไมล์ ODO อัตโนมัติจาก GPS + อ่านไมล์จริง OBD2 (PID 01A6) • แสดงค่าตามจริง (—) เมื่อยังไม่เสียบ OBD2 • ปุ่มลัดเปิด Zontes Smart 1 แตะ",
-  "notesEn": "v4.3.0: Auto-stop mobile service on bike signal loss (5.5s watchdog) & instant passive auto-reconnect on bike start via Wi-Fi/BT watcher • Automatic GPS ODO increment + real OBD2 ECU ODO (PID 01A6) • Honest '—' telemetry when OBD2/TPMS offline • 1-tap Zontes Smart keyless shortcut"
+  "releaseNotes": "v4.3.1 Live GPS Fix for Nearby Centers & Gas Stations: (1) แก้ปัญหาศูนย์บริการ Zontes ใกล้ฉัน และ ปั๊มน้ำมันใกล้ฉัน จำพิกัดเก่า/ค้างกรุงเทพฯ — เพิ่มระบบดึง GPS สด (getCurrentLocation + FUSED/GPS/Network) ตั้งแต่เปิดแอป และจับตำแหน่งสดต่อเนื่องขณะเปิดแอป (หยุดอัตโนมัติเมื่อพับจอ ไม่กินแบต) • (2) อัปเดตระยะศูนย์บริการและปั๊มน้ำมันอัตโนมัติทันทีเมื่อขยับเกิน 300–500 เมตร หรือกด 'อัปเดต GPS' • (3) รวมครบการแก้ระบบหยุด/เชื่อมต่อจอรถอัตโนมัติ + ไมล์จริง GPS/OBD2 จาก v4.3.0",
+  "notesTh": "v4.3.1: แก้พิกัด GPS ค้างค่าเดิม — ศูนย์บริการ Zontes ใกล้ฉัน และ ปั๊มน้ำมันใกล้ฉัน ดึงตำแหน่ง GPS สดจริงและอัปเดตระยะอัตโนมัติตามตำแหน่งปัจจุบันทันที (แม้ไม่ได้ต่อจอรถ)",
+  "notesEn": "v4.3.1: Active live GPS fix (Fused/GPS/Network) while app is open — Nearby Zontes Centers and Fuel Stations now auto-update distances live from your real current location"
 }
