@@ -1,10 +1,10 @@
 {
-  "versionCode": 20,
-  "versionName": "3.1.0",
+  "versionCode": 21,
+  "versionName": "3.2.0",
   "apkUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-Android.apk",
   "fallbackApkUrl": "https://raw.githubusercontent.com/dd34sz/zonlink-releases/main/ZonLink-Android.apk",
   "ipaUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-iOS.ipa",
-  "releaseNotes": "v3.1.0: เพิ่มระบบเช็กระยะ 2 รูปแบบ — (1) ตารางเช็กระยะ Official อิงคู่มือศูนย์ Zontes Thailand จริง (1,000 / 4,000 / 8,000 / 10,000 / 12,000 / 16,000 / 20,000 / 28,000 / 40,000 กม.) แยกรายการ [R] เปลี่ยนใหม่ / [I] ตรวจเช็ก / [T] ขันแน่น พร้อมปุ่มติ๊กบันทึกว่าทำแล้ว และ (2) โหมดกำหนดเอง (Custom) เพิ่ม-แก้ไข-ลบ-รีเซ็ตได้ทั้งแบบวนซ้ำทุก X กม. หรือระบุเลขไมล์เป้าหมาย",
-  "notesTh": "v3.1.0: ระบบเช็กระยะ 2 รูปแบบ — (1) คู่มือศูนย์ Official Zontes Thailand จริง (1,000–40,000 กม. แยก [R] เปลี่ยน / [I] เช็ก / [T] ขันแน่น + บันทึกเช็กแล้ว) และ (2) โหมดกำหนดเอง (Custom) เพิ่ม-แก้ไข-ลบ-รีเซ็ตได้อิสระ",
-  "notesEn": "v3.1.0: Dual-Mode Maintenance System — (1) Official Zontes Thailand Owner's Manual milestones (1,000–40,000 km with [R] Replace / [I] Inspect / [T] Tighten checklists + done log) and (2) Custom user-defined recurring or target-ODO reminders (Add/Edit/Delete/Reset)"
+  "releaseNotes": "v3.2.0: ย้ายค้นหาเส้นทางและแผนที่กลับไปแท็บ 'จอรถ' + แก้ปุ่มแผนที่เต็มจอให้แสดงบนจอแอปทันที + เพิ่มศูนย์บริการ Zontes 122 สาขาทั่วไทยค้นหาตามรัศมี GPS จริงในแท็บ 'ดูแลรถ' + ออกแบบธีมจอ TFT 4 แบบแยกกันชัดเจน (Tesla Minimal / GT Telemetry / Navigator Wide / Portrait Gallery) + ปรับอัลบั้มภาพเป็นแนวตั้ง 3:4 แท้ไม่ยืดไม่ตัดหัว",
+  "notesTh": "v3.2.0: ย้ายแผนที่กลับไปแท็บ 'จอรถ' + ศูนย์ Zontes 122 สาขาตามรัศมี GPS จริงใน 'ดูแลรถ' + ธีมจอ 4 แบบแยกหน้าตาชัดเจน + อัลบั้มภาพแนวตั้ง 3:4 แท้ไม่ยืดไม่ตัดหัว",
+  "notesEn": "v3.2.0: Moved Navigation to Dash tab + Fixed in-app full-screen map + 122-branch official Zontes Thailand GPS radius dealer finder in Care tab + 4 completely distinct TFT Studio themes + True 3:4 EXIF-aware portrait photo gallery"
 }
