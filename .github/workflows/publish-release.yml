@@ -16,18 +16,19 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Publish GitHub Release with Android APK & iOS IPA
-        uses: softprops/action-gh-release@v2
-        with:
-          name: Zonlink ${{ github.ref_name }}
-          body: |
-            ## Zonlink (${{ github.ref_name }})
-            - **Direct Android APK (1-tap install, no zip, no login):**
-              https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-Android.apk
-            - **Direct iOS IPA (AltStore / SideStore / Sideloadly):**
-              https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-iOS.ipa
-            - Supports automatic In-App OTA updates on Android (no uninstall needed).
-          files: |
-            ZonLink-Android.apk
-            ZonLink-iOS.ipa
-            version.json
-          make_latest: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" ZonLink-Android.apk ZonLink-iOS.ipa version.json --clobber
+            gh release edit "$TAG" --latest
+          else
+            gh release create "$TAG" \
+              ZonLink-Android.apk \
+              ZonLink-iOS.ipa \
+              version.json \
+              --title "Zonlink $TAG" \
+              --latest \
+              --notes "Zonlink ($TAG) — Direct Android APK & iOS IPA with automatic in-app OTA updates."
+          fi
