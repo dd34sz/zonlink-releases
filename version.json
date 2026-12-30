@@ -1,10 +1,11 @@
 {
-  "versionCode": 24,
-  "versionName": "3.5.0",
+  "versionCode": 25,
+  "versionName": "3.6.0",
   "apkUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-Android.apk",
   "fallbackApkUrl": "https://raw.githubusercontent.com/dd34sz/zonlink-releases/main/ZonLink-Android.apk",
   "ipaUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-iOS.ipa",
-  "releaseNotes": "v3.5.0 Supercar 3D Clusters, 1-Tap Connect & First-Open Popups: (1) เพิ่มปุ่ม เชื่อมต่อรถ / สแกน QR จอรถ / ตัดการเชื่อมต่อ ที่หน้าแรก (รถของฉัน) และปุ่มแถบด้านบนกดเชื่อมต่อ/ตัดการเชื่อมต่อได้ทันทีจากทุกแท็บ • (2) อัปเกรดธีมหน้าปัด 3D ระดับ Supercar ใหม่ทั้งหมด 4 สไตล์ในแท็บ สตูดิโอ (Apex Carbon, Cyber Night HUD, Alpine Titanium, Gallery Spotlight) วางตัวเลขสดพอดีกลางวงมาตรวัด • (3) แก้ Popup แจ้งเตือนตอนเปิดแอปครบทั้ง 2 กรณี: เช็กอัปเดตอัตโนมัติทั้งตอนเปิดใหม่และสลับกลับเข้าแอป + Popup สรุปฟีเจอร์ใหม่ครั้งแรกหลังอัปเดต",
-  "notesTh": "v3.5.0: ปุ่มเชื่อมต่อ/ตัดการเชื่อมต่อรถ 1 แตะทั้งหน้าแรกและแถบบน • 4 ธีมหน้าปัด 3D ระดับ Supercar ใหม่ทั้งหมด • แก้ Popup อัปเดตและ Popup ต้อนรับครั้งแรกที่เปิดแอป",
-  "notesEn": "v3.5.0: 1-Tap Connect / Disconnect Bike buttons on Home & Top Header • 4 Photorealistic 3D Supercar TFT Clusters in Studio • Fixed First-Open & On-Resume OTA Update Popup + What's New Welcome Popup"
+  "feedbackWebhookUrl": "",
+  "releaseNotes": "v3.6.0 UX Polish & Feedback Sheet: (1) แก้แถบซ้ายบนจอ TFT โหมดแผนที่เต็มจอไม่ให้ถูกแผนที่ทับแล้ว คงที่ครบทุกหน้าจอ • (2) เปลี่ยนปุ่ม Z−/Z13+ เป็น ซูมออก − / ซูมเข้า + อ่านง่ายทั้งในแอป วิดเจ็ต และรีโมทปิดจอ • (3) ปรับแผงควบคุมมีเดียและระดับเสียงใหม่ แยกแถวชัดเจน กดง่ายเต็มนิ้ว • (4) เพิ่มปุ่ม ส่งคำติชม / ข้อเสนอแนะ เก็บลง Google Sheet",
+  "notesTh": "v3.6.0: แก้แถบซ้ายโหมดแผนที่หาย • เปลี่ยนปุ่ม Z-/Z+ เป็น ซูมออก/ซูมเข้า • ปรับแผงควบคุมเพลงและเสียงใหม่กดง่ายขึ้น • เพิ่มปุ่มส่งคำติชมเข้า Google Sheet",
+  "notesEn": "v3.6.0: Fixed TFT left dock clipping in Map mode • Clear Zoom Out/In labels everywhere • Redesigned spacious Media & Volume deck • Added In-App Feedback Dialog synced to Google Sheet"
 }
