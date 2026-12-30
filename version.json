@@ -1,11 +1,11 @@
 {
-  "versionCode": 25,
-  "versionName": "3.6.0",
+  "versionCode": 26,
+  "versionName": "3.6.1",
   "apkUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-Android.apk",
   "fallbackApkUrl": "https://raw.githubusercontent.com/dd34sz/zonlink-releases/main/ZonLink-Android.apk",
   "ipaUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-iOS.ipa",
   "feedbackWebhookUrl": "",
-  "releaseNotes": "v3.6.0 UX Polish & Feedback Sheet: (1) แก้แถบซ้ายบนจอ TFT โหมดแผนที่เต็มจอไม่ให้ถูกแผนที่ทับแล้ว คงที่ครบทุกหน้าจอ • (2) เปลี่ยนปุ่ม Z−/Z13+ เป็น ซูมออก − / ซูมเข้า + อ่านง่ายทั้งในแอป วิดเจ็ต และรีโมทปิดจอ • (3) ปรับแผงควบคุมมีเดียและระดับเสียงใหม่ แยกแถวชัดเจน กดง่ายเต็มนิ้ว • (4) เพิ่มปุ่ม ส่งคำติชม / ข้อเสนอแนะ เก็บลง Google Sheet",
-  "notesTh": "v3.6.0: แก้แถบซ้ายโหมดแผนที่หาย • เปลี่ยนปุ่ม Z-/Z+ เป็น ซูมออก/ซูมเข้า • ปรับแผงควบคุมเพลงและเสียงใหม่กดง่ายขึ้น • เพิ่มปุ่มส่งคำติชมเข้า Google Sheet",
-  "notesEn": "v3.6.0: Fixed TFT left dock clipping in Map mode • Clear Zoom Out/In labels everywhere • Redesigned spacious Media & Volume deck • Added In-App Feedback Dialog synced to Google Sheet"
+  "releaseNotes": "v3.6.1 Collapsible TFT Controls: (1) เพิ่มปุ่มพับเก็บ/กางออก (พับเก็บ ▲ / กางออก ▼) ให้กล่องควบคุมหน้าจอ TFT (หน้าหลัก / แผนที่ / แชท / อัลบั้ม + ปุ่มเสริมทั้งหมด) พร้อมแสดงโหมดปัจจุบันและจำสถานะการพับไว้ให้อัตโนมัติ • (2) รวมทุกอัปเดต v3.6.0: แถบซ้ายโหมดแผนที่คงที่, ปุ่มซูมออก/ซูมเข้า, แผงมีเดียใหม่ และปุ่มส่งคำติชมเข้า Google Sheet",
+  "notesTh": "v3.6.1: พับเก็บ/กางออกกลุ่มปุ่มควบคุมหน้าจอ TFT (หน้าหลัก/แผนที่/แชท/อัลบั้ม) ได้แล้ว พร้อมจำสถานะอัตโนมัติ",
+  "notesEn": "v3.6.1: Collapsible TFT Display Controls group (Home/Map/Chat/Album & tools) with persistent collapse state and active mode pill"
 }
