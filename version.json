@@ -1,12 +1,12 @@
 {
-  "versionCode": 29,
-  "versionName": "4.2.0",
+  "versionCode": 30,
+  "versionName": "4.3.0",
   "apkUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-Android.apk",
   "fallbackApkUrl": "https://raw.githubusercontent.com/dd34sz/zonlink-releases/main/ZonLink-Android.apk",
   "ipaUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-iOS.ipa",
   "backendApiUrl": "",
   "feedbackWebhookUrl": "",
-  "releaseNotes": "v4.2.0 Distinct Studio Cockpit Palettes: (1) แยกโทนสีหน้าปัดทั้งแผงจอ 4 สไตล์ชัดเจนในสตูดิโอ: Obsidian น้ำเงินดำ, Night Emerald เขียวมรกต, Daylight ขาวสว่างสู้แดด, Motorsport Red แดงคาร์บอน (เปลี่ยนทั้งพื้นหลัง แถบซ้าย การ์ด และเส้นขอบทันที) • (2) การ์ดขวาแผนที่ 4 แบบแตกต่างกันชัดเจน (โหมดรูป 3:4 + แชท โชว์รูปรถ Zontes สีจริงแม้ยังไม่เพิ่มรูป) • (3) แก้หัวข้อ Popup ต้อนรับหลังอัปเดตเป็น อัปเดตเป็น v4.2.0 สำเร็จแล้ว ✓ ให้ชัดเจนไม่สับสน",
-  "notesTh": "v4.2.0: แยกโทนสีจอ TFT 4 สไตล์ชัดเจนทั้งแผงจอในสตูดิโอ • โชว์รูปรถ Zontes สีจริงในโหมดอัลบั้ม • แก้ข้อความ Popup หลังอัปเดตให้ชัดเจนไม่สับสน",
-  "notesEn": "v4.2.0: 4 genuinely distinct full-cockpit Studio palettes (Obsidian, Night Emerald, Daylight, Motorsport Red) • Zontes bike showcase in default Photo widget • Clear post-update welcome title"
+  "releaseNotes": "v4.3.0 Auto-Stop & Instant Auto-Reconnect + Real ODO: (1) แก้ระบบการเชื่อมต่อใหม่ทั้งหมด: เมื่อดับรถหรือไม่เจอสัญญาณจอรถ 5.5 วินาที แอปจะหยุดทำงานอัตโนมัติทันที (ไม่ค้าง ไม่กินแบต) และทันทีที่สตาร์ทรถใหม่ ระบบ BikeSignalWatcher + Bluetooth จะปลุกเชื่อมต่อให้อัตโนมัติในครั้งเดียว ไม่ต้องกดตัด/ต่อซ้ำหลายรอบ • (2) เพิ่มระบบเลขไมล์จริง: บวกเพิ่ม ODO อัตโนมัติตามระยะขี่จริงจาก GPS และรองรับอ่านไมล์จริงจาก ECU ผ่าน OBD2 PID 01A6 • (3) แสดงค่าแบต/หม้อน้ำ/ลมยางเป็น '—' ตามจริงเมื่อยังไม่ได้เสียบ OBD2/TPMS • (4) เพิ่มปุ่มลัดเปิด Zontes Smart 1 แตะสำหรับคำสั่งล็อก/เปิดเบาะ/ฝาถังที่เข้ารหัสจากโรงงาน Zontes",
+  "notesTh": "v4.3.0: หยุดทำงานอัตโนมัติเมื่อไม่เจอสัญญาณรถ & กลับมาเชื่อมต่อเองทันทีเมื่อสตาร์ทรถ (แก้ปัญหาต้องกดตัด/ต่อหลายรอบ) • บวกเลขไมล์ ODO อัตโนมัติจาก GPS + อ่านไมล์จริง OBD2 (PID 01A6) • แสดงค่าตามจริง (—) เมื่อยังไม่เสียบ OBD2 • ปุ่มลัดเปิด Zontes Smart 1 แตะ",
+  "notesEn": "v4.3.0: Auto-stop mobile service on bike signal loss (5.5s watchdog) & instant passive auto-reconnect on bike start via Wi-Fi/BT watcher • Automatic GPS ODO increment + real OBD2 ECU ODO (PID 01A6) • Honest '—' telemetry when OBD2/TPMS offline • 1-tap Zontes Smart keyless shortcut"
 }
