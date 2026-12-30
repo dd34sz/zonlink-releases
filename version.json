@@ -1,10 +1,10 @@
 {
-  "versionCode": 22,
-  "versionName": "3.3.0",
+  "versionCode": 23,
+  "versionName": "3.4.0",
   "apkUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-Android.apk",
   "fallbackApkUrl": "https://raw.githubusercontent.com/dd34sz/zonlink-releases/main/ZonLink-Android.apk",
   "ipaUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-iOS.ipa",
-  "releaseNotes": "v3.3.0: อัปเกรดวิดเจ็ตหน้าจอโฮม 2 แถวปุ่มใหญ่เท่ากันทุกปุ่ม (ต่อจอ/หยุด • สลับจอ • YouTube • ⏮/⏯/⏭ • ซูมแผนที่) + แถบควบคุมบนหน้าจอล็อกแสดงตลอดโดยไม่ต้องปลดล็อก + หน้า 'รีโมทขณะปิดจอ' ปุ่มยักษ์ OLED คุมจอรถ/เพลง/เสียงได้แม้ใส่ถุงมือ",
-  "notesTh": "v3.3.0: วิดเจ็ตหน้าจอโฮม 2 แถวปุ่มใหญ่เท่ากันทุกปุ่ม + แถบรีโมทบนหน้าจอล็อกไม่ต้องปลดล็อก + หน้า 'รีโมทขณะปิดจอ' ปุ่มยักษ์กดง่ายแม้ใส่ถุงมือ",
-  "notesEn": "v3.3.0: Redesigned 2-row equal-button Home-Screen Widget + Lock-Screen RemoteViews notification deck + Giant OLED Lock-Screen Remote (no PIN unlock needed)"
+  "releaseNotes": "v3.4.0 Flagship Studio & Controls: (1) ธีมจอ TFT ภาพพื้นหลังสตูดิโอจริง 4 สไตล์ + ฟีเจอร์เฉพาะตัว: Apex Carbon (วัดองศาเอียงโค้งจริง + จับเวลา 0–60/0–100 อัตโนมัติ), Cyber Night HUD, Alpine Titanium (ความสูงระดับน้ำทะเล + เข็มทิศ 360°), Gallery Spotlight (สปอตไลท์ส่องรูปแนวตั้ง 3:4) • (2) แถบซ้ายบนจอ TFT คงที่ทุกหน้าจอไม่หายแล้ว • (3) วิดเจ็ตหน้าโฮม 2 แถวปุ่มใหญ่เท่ากันทุกปุ่ม + รีโมทขณะปิดจอไม่ต้องปลดล็อก",
+  "notesTh": "v3.4.0: ธีมสตูดิโอภาพจริง 4 สไตล์ + วัดองศาเอียงโค้ง/จับเวลา 0–100/ความสูงระดับน้ำทะเล + แถบซ้ายจอ TFT คงที่ทุกหน้า + วิดเจ็ตหน้าโฮม & รีโมทขณะปิดจอปุ่มใหญ่",
+  "notesEn": "v3.4.0: 4 Studio-Grade Automotive TFT Themes with Live Lean Angle, Auto 0-100 Sprint, GPS Altitude & Compass + Unified TFT Left Sidebar Dock across all views + 2-Row Home Widget & Giant Lock-Screen Remote"
 }
