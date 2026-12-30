@@ -1,12 +1,12 @@
 {
-  "versionCode": 32,
-  "versionName": "4.3.2",
-  "apkUrl": "https://github.com/dd34sz/zonlink-releases/releases/download/v4.3.2/ZonLink-Android.apk",
+  "versionCode": 33,
+  "versionName": "4.4.0",
+  "apkUrl": "https://github.com/dd34sz/zonlink-releases/releases/download/v4.4.0/ZonLink-Android.apk",
   "fallbackApkUrl": "https://raw.githubusercontent.com/dd34sz/zonlink-releases/main/ZonLink-Android.apk",
   "ipaUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-iOS.ipa",
   "backendApiUrl": "",
   "feedbackWebhookUrl": "",
-  "releaseNotes": "v4.3.2 Zero-Loop OTA Fix + Live GPS + Auto-Reconnect: (1) แก้ปัญหาอัปเดตแล้วเปิดใหม่ยังแจ้งอัปเดตซ้ำถาวร — ล็อกลิงก์ APK ตรงตามเลขแท็กเวอร์ชัน (v4.3.2) + ตรวจสอบ versionCode จริงในไฟล์ APK ก่อนเปิดหน้าติดตั้งทุกครั้ง และตัดแคช CDN อัตโนมัติ • (2) รวมครบระบบ GPS สดสำหรับศูนย์บริการ Zontes ใกล้ฉัน / ปั๊มน้ำมันใกล้ฉัน (v4.3.1) + หยุด/เชื่อมต่อจอรถอัตโนมัติ & ไมล์จริง GPS/OBD2 (v4.3.0)",
-  "notesTh": "v4.3.2: แก้ปัญหาอัปเดตแล้วแจ้งอัปเดตซ้ำถาวร (ล็อกลิงก์ตรงตามเวอร์ชัน + ตรวจ versionCode จริงในไฟล์ APK ก่อนติดตั้ง) • รวมครบแก้ GPS สดและระบบเชื่อมต่อจอรถอัตโนมัติ",
-  "notesEn": "v4.3.2: Permanent fix for repeated OTA update prompts (tag-pinned APK URL + archive versionCode verification before install) • Includes live GPS and auto-stop/auto-reconnect engine"
+  "releaseNotes": "v4.4.0 Critical Connection Fix: แก้จุดบกพร่องทั้ง 4 จุดที่ทำให้ v4.3.x เชื่อมต่อจอรถไม่ได้ — (1) เพิ่มเวลาจับ Wi-Fi จอรถกลับเป็น 25 วินาที + รองรับใช้ Wi-Fi ที่ต่ออยู่แล้วทันทีโดยไม่ตัดเน็ตทิ้ง • (2) หน่วงเวลา DHCP 450ms หลังต่อ Wi-Fi ก่อนยิงพอร์ต 10930 • (3) เลื่อน Watchdog ให้เริ่มนับเฉพาะหลังภาพวิดีโอติดแล้ว (ไม่ตัดทิ้งระหว่างจับมือเชื่อมต่อ) • (4) ปิดการสั่งตัดการเชื่อมต่อจอจากสัญญาณ Bluetooth หลุดชั่วคราว (คงระบบหยุดอัตโนมัติเมื่อดับรถจริง + กลับมาต่อเองเมื่อสตาร์ทรถครบถ้วน)",
+  "notesTh": "v4.4.0: แก้ด่วนให้เชื่อมต่อจอรถติดง่ายเหมือนเดิม (ขยายเวลาจับ Wi-Fi 25 วิ, ใช้ Wi-Fi เดิมได้ทันที, ไม่ตัดกลางคันตอนจับมือเชื่อมต่อ และกันสัญญาณ BT แกว่งตัดจอ)",
+  "notesEn": "v4.4.0: Critical connection hotfix — restored 25s Wi-Fi join + existing SSID reuse, 450ms DHCP settle, post-stream-only idle watchdog, and removed BT disconnect interference"
 }
