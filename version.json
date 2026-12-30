@@ -1,10 +1,10 @@
 {
-  "versionCode": 21,
-  "versionName": "3.2.0",
+  "versionCode": 22,
+  "versionName": "3.3.0",
   "apkUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-Android.apk",
   "fallbackApkUrl": "https://raw.githubusercontent.com/dd34sz/zonlink-releases/main/ZonLink-Android.apk",
   "ipaUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-iOS.ipa",
-  "releaseNotes": "v3.2.0: ย้ายค้นหาเส้นทางและแผนที่กลับไปแท็บ 'จอรถ' + แก้ปุ่มแผนที่เต็มจอให้แสดงบนจอแอปทันที + เพิ่มศูนย์บริการ Zontes 122 สาขาทั่วไทยค้นหาตามรัศมี GPS จริงในแท็บ 'ดูแลรถ' + ออกแบบธีมจอ TFT 4 แบบแยกกันชัดเจน (Tesla Minimal / GT Telemetry / Navigator Wide / Portrait Gallery) + ปรับอัลบั้มภาพเป็นแนวตั้ง 3:4 แท้ไม่ยืดไม่ตัดหัว",
-  "notesTh": "v3.2.0: ย้ายแผนที่กลับไปแท็บ 'จอรถ' + ศูนย์ Zontes 122 สาขาตามรัศมี GPS จริงใน 'ดูแลรถ' + ธีมจอ 4 แบบแยกหน้าตาชัดเจน + อัลบั้มภาพแนวตั้ง 3:4 แท้ไม่ยืดไม่ตัดหัว",
-  "notesEn": "v3.2.0: Moved Navigation to Dash tab + Fixed in-app full-screen map + 122-branch official Zontes Thailand GPS radius dealer finder in Care tab + 4 completely distinct TFT Studio themes + True 3:4 EXIF-aware portrait photo gallery"
+  "releaseNotes": "v3.3.0: อัปเกรดวิดเจ็ตหน้าจอโฮม 2 แถวปุ่มใหญ่เท่ากันทุกปุ่ม (ต่อจอ/หยุด • สลับจอ • YouTube • ⏮/⏯/⏭ • ซูมแผนที่) + แถบควบคุมบนหน้าจอล็อกแสดงตลอดโดยไม่ต้องปลดล็อก + หน้า 'รีโมทขณะปิดจอ' ปุ่มยักษ์ OLED คุมจอรถ/เพลง/เสียงได้แม้ใส่ถุงมือ",
+  "notesTh": "v3.3.0: วิดเจ็ตหน้าจอโฮม 2 แถวปุ่มใหญ่เท่ากันทุกปุ่ม + แถบรีโมทบนหน้าจอล็อกไม่ต้องปลดล็อก + หน้า 'รีโมทขณะปิดจอ' ปุ่มยักษ์กดง่ายแม้ใส่ถุงมือ",
+  "notesEn": "v3.3.0: Redesigned 2-row equal-button Home-Screen Widget + Lock-Screen RemoteViews notification deck + Giant OLED Lock-Screen Remote (no PIN unlock needed)"
 }
