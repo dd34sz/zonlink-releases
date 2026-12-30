@@ -1,10 +1,10 @@
 {
-  "versionCode": 23,
-  "versionName": "3.4.0",
+  "versionCode": 24,
+  "versionName": "3.5.0",
   "apkUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-Android.apk",
   "fallbackApkUrl": "https://raw.githubusercontent.com/dd34sz/zonlink-releases/main/ZonLink-Android.apk",
   "ipaUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-iOS.ipa",
-  "releaseNotes": "v3.4.0 Flagship Studio & Controls: (1) ธีมจอ TFT ภาพพื้นหลังสตูดิโอจริง 4 สไตล์ + ฟีเจอร์เฉพาะตัว: Apex Carbon (วัดองศาเอียงโค้งจริง + จับเวลา 0–60/0–100 อัตโนมัติ), Cyber Night HUD, Alpine Titanium (ความสูงระดับน้ำทะเล + เข็มทิศ 360°), Gallery Spotlight (สปอตไลท์ส่องรูปแนวตั้ง 3:4) • (2) แถบซ้ายบนจอ TFT คงที่ทุกหน้าจอไม่หายแล้ว • (3) วิดเจ็ตหน้าโฮม 2 แถวปุ่มใหญ่เท่ากันทุกปุ่ม + รีโมทขณะปิดจอไม่ต้องปลดล็อก",
-  "notesTh": "v3.4.0: ธีมสตูดิโอภาพจริง 4 สไตล์ + วัดองศาเอียงโค้ง/จับเวลา 0–100/ความสูงระดับน้ำทะเล + แถบซ้ายจอ TFT คงที่ทุกหน้า + วิดเจ็ตหน้าโฮม & รีโมทขณะปิดจอปุ่มใหญ่",
-  "notesEn": "v3.4.0: 4 Studio-Grade Automotive TFT Themes with Live Lean Angle, Auto 0-100 Sprint, GPS Altitude & Compass + Unified TFT Left Sidebar Dock across all views + 2-Row Home Widget & Giant Lock-Screen Remote"
+  "releaseNotes": "v3.5.0 Supercar 3D Clusters, 1-Tap Connect & First-Open Popups: (1) เพิ่มปุ่ม เชื่อมต่อรถ / สแกน QR จอรถ / ตัดการเชื่อมต่อ ที่หน้าแรก (รถของฉัน) และปุ่มแถบด้านบนกดเชื่อมต่อ/ตัดการเชื่อมต่อได้ทันทีจากทุกแท็บ • (2) อัปเกรดธีมหน้าปัด 3D ระดับ Supercar ใหม่ทั้งหมด 4 สไตล์ในแท็บ สตูดิโอ (Apex Carbon, Cyber Night HUD, Alpine Titanium, Gallery Spotlight) วางตัวเลขสดพอดีกลางวงมาตรวัด • (3) แก้ Popup แจ้งเตือนตอนเปิดแอปครบทั้ง 2 กรณี: เช็กอัปเดตอัตโนมัติทั้งตอนเปิดใหม่และสลับกลับเข้าแอป + Popup สรุปฟีเจอร์ใหม่ครั้งแรกหลังอัปเดต",
+  "notesTh": "v3.5.0: ปุ่มเชื่อมต่อ/ตัดการเชื่อมต่อรถ 1 แตะทั้งหน้าแรกและแถบบน • 4 ธีมหน้าปัด 3D ระดับ Supercar ใหม่ทั้งหมด • แก้ Popup อัปเดตและ Popup ต้อนรับครั้งแรกที่เปิดแอป",
+  "notesEn": "v3.5.0: 1-Tap Connect / Disconnect Bike buttons on Home & Top Header • 4 Photorealistic 3D Supercar TFT Clusters in Studio • Fixed First-Open & On-Resume OTA Update Popup + What's New Welcome Popup"
 }
