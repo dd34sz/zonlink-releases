@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-30",
-  "note": "แก้ไข affiliateUrl เป็นลิงก์ Shopee / Lazada / TikTok Shop Affiliate ของคุณได้ตลอดเวลา แอป Zonlink จะโหลดอัตโนมัติโดยไม่ต้องอัปเดต APK!",
+  "note": "จัดการผ่าน Zonlink Admin Backend — แอป Zonlink โหลดอัตโนมัติโดยไม่ต้องอัปเดต APK",
   "items": [
     {
       "id": "150x_crashbar",
@@ -9,7 +9,9 @@
       "subtitleTh": "เหล็กหนาพ่นพาวเดอร์โค้ทสีดำด้าน ติดตั้งรูน็อตเดิมไม่เจาะแฟริ่ง",
       "subtitleEn": "Matte-black powder-coated steel guard, bolt-on fitment",
       "category": "PROTECTION",
-      "compatibleModels": ["ZONTES_150X"],
+      "compatibleModels": [
+        "ZONTES_150X"
+      ],
       "priceThb": "฿1,690",
       "platform": "Shopee",
       "badgeTh": "ตรงรุ่น 150X",
@@ -22,7 +24,9 @@
       "subtitleTh": "อลูมิเนียมอัลลอยรับน้ำหนักสูง พร้อมจุดยึดกล่องท้ายทุกรุ่น",
       "subtitleEn": "Heavy-duty alloy rear carrier ready for top boxes",
       "category": "TOURING",
-      "compatibleModels": ["ZONTES_150X"],
+      "compatibleModels": [
+        "ZONTES_150X"
+      ],
       "priceThb": "฿1,290",
       "platform": "Shopee",
       "badgeTh": "ตรงรุ่น 150X",
@@ -35,7 +39,13 @@
       "subtitleTh": "โพลีคาร์บอเนตใส/สโมค ตัดลมปะทะหมวกกันน็อก ลดเสียงลมขี่ทางไกล",
       "subtitleEn": "Clear/smoke polycarbonate touring screen reducing helmet wind noise",
       "category": "TOURING",
-      "compatibleModels": ["ZONTES_350D", "ZONTES_350E", "ZONTES_368D", "ZONTES_368K", "ZONTES_368E_ETC"],
+      "compatibleModels": [
+        "ZONTES_350D",
+        "ZONTES_350E",
+        "ZONTES_368D",
+        "ZONTES_368K",
+        "ZONTES_368E_ETC"
+      ],
       "priceThb": "฿1,450",
       "platform": "Shopee",
       "badgeTh": "ขายดีสายทัวร์ริ่ง",
@@ -48,7 +58,10 @@
       "subtitleTh": "กันน้ำ IP67 บุภายในกันกระแทก ใส่หมวกเต็มใบได้ 1–2 ใบ",
       "subtitleEn": "Waterproof IP67 padded aluminum top case with quick-release base",
       "category": "TOURING",
-      "compatibleModels": ["ZONTES_368G", "ZONTES_703F"],
+      "compatibleModels": [
+        "ZONTES_368G",
+        "ZONTES_703F"
+      ],
       "priceThb": "฿3,490",
       "platform": "Shopee",
       "badgeTh": "สาย ADV ห้ามพลาด",
@@ -61,7 +74,11 @@
       "subtitleTh": "คัตออฟคมไม่แยงตา เพิ่มทัศนวิสัยขี่กลางคืนและฝนตกหนัก",
       "subtitleEn": "Sharp cutoff beam for night highway & rain riding",
       "category": "TECH",
-      "compatibleModels": ["ZONTES_368G", "ZONTES_703F", "ZONTES_150X"],
+      "compatibleModels": [
+        "ZONTES_368G",
+        "ZONTES_703F",
+        "ZONTES_150X"
+      ],
       "priceThb": "฿1,890",
       "platform": "Lazada",
       "badgeTh": "แนะนำสายทริปกลางคืน",
@@ -74,7 +91,9 @@
       "subtitleTh": "ซับแรงสั่นสะเทือน 4 จุด ล็อกแน่น 1 มือ เหมาะใช้คู่ Zonlink",
       "subtitleEn": "4-point vibration dampener protecting phone OIS camera",
       "category": "TECH",
-      "compatibleModels": ["ALL"],
+      "compatibleModels": [
+        "ALL"
+      ],
       "priceThb": "฿690",
       "platform": "Shopee",
       "badgeTh": "ยอดนิยม #1",
@@ -87,7 +106,9 @@
       "subtitleTh": "ฟังเพลง คุยสาย และฟังเสียงนำทาง/อ่านแชทจาก Zonlink ชัดเจน",
       "subtitleEn": "Crystal-clear music, navigation & chat read-aloud via Zonlink",
       "category": "TECH",
-      "compatibleModels": ["ALL"],
+      "compatibleModels": [
+        "ALL"
+      ],
       "priceThb": "฿1,390",
       "platform": "Shopee",
       "badgeTh": "ใช้คู่ Zonlink ดีสุด",
@@ -100,7 +121,9 @@
       "subtitleTh": "กันรอยขีดข่วน + ลดแสงสะท้อนแดดเที่ยง มองแผนที่บนจอชัดขึ้น",
       "subtitleEn": "Scratch-resistant matte anti-glare film for bright daylight riding",
       "category": "PROTECTION",
-      "compatibleModels": ["ALL"],
+      "compatibleModels": [
+        "ALL"
+      ],
       "priceThb": "฿189",
       "platform": "Shopee",
       "badgeTh": "ควรติดตั้งแต่ป้ายแดง",
@@ -113,7 +136,9 @@
       "subtitleTh": "ตรงสเปกคู่มือ Zontes Thailand ลดความร้อน รอบเครื่องลื่นกว่าเดิม",
       "subtitleEn": "Spec-matched synthetic oil for cooler, smoother Zontes engines",
       "category": "MAINTENANCE",
-      "compatibleModels": ["ALL"],
+      "compatibleModels": [
+        "ALL"
+      ],
       "priceThb": "฿590",
       "platform": "Shopee",
       "badgeTh": "เช็กระยะคุ้มกว่า",
@@ -126,7 +151,9 @@
       "subtitleTh": "ติดใต้เบาะอุ่นใจเวลาออกทริป ตั้งค่า PSI ปั๊มตัดอัตโนมัติ",
       "subtitleEn": "Compact under-seat inflator with preset PSI auto shut-off",
       "category": "MAINTENANCE",
-      "compatibleModels": ["ALL"],
+      "compatibleModels": [
+        "ALL"
+      ],
       "priceThb": "฿990",
       "platform": "Lazada",
       "badgeTh": "ติดรถไว้ต้องมี",
@@ -139,7 +166,9 @@
       "subtitleTh": "กันกระแทกกันน้ำรีโมท Keyless ทรงหรูพอดีมือ",
       "subtitleEn": "Precision protective shell for Zontes smart keyless fob",
       "category": "PROTECTION",
-      "compatibleModels": ["ALL"],
+      "compatibleModels": [
+        "ALL"
+      ],
       "priceThb": "฿290",
       "platform": "Shopee",
       "badgeTh": "ของแต่งยอดฮิต",
@@ -152,7 +181,9 @@
       "subtitleTh": "ขี่ทางไกล 300+ กม. ไม่ปวดก้น ไม่อับชื้นเวลาฝนตก",
       "subtitleEn": "Breathable shock-absorbing cushion for long-distance rides",
       "category": "TOURING",
-      "compatibleModels": ["ALL"],
+      "compatibleModels": [
+        "ALL"
+      ],
       "priceThb": "฿490",
       "platform": "Lazada",
       "badgeTh": "สายขี่ไกลชอบ",
