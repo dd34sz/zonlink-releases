@@ -1,12 +1,12 @@
 {
-  "versionCode": 28,
-  "versionName": "4.1.0",
+  "versionCode": 29,
+  "versionName": "4.2.0",
   "apkUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-Android.apk",
   "fallbackApkUrl": "https://raw.githubusercontent.com/dd34sz/zonlink-releases/main/ZonLink-Android.apk",
   "ipaUrl": "https://github.com/dd34sz/zonlink-releases/releases/latest/download/ZonLink-iOS.ipa",
   "backendApiUrl": "",
   "feedbackWebhookUrl": "",
-  "releaseNotes": "v4.1.0 Clean UX & 2-Way Admin Backend: (1) ปรับไอคอนพับเก็บ ▲/▼ ให้เป็นมาตรฐานเดียวกันทั้งหมด ทั้งควบคุมหน้าจอ TFT และระบบเช็กระยะ • (2) ทำหัวข้อ ระบบเช็กระยะ ในแท็บดูแลรถให้พับได้ (เริ่มแบบพับไว้ไม่เกะกะ) • (3) ปรับหมวด แนะนำของแต่ง ในสตูดิโอให้เรียบหรูไม่ Hard-sell และย้าย แต่งจอ 1:1 ขึ้นเป็นหน้าแรก • (4) รองรับหลังบ้าน 2 ทาง (Google Sheet Feedback + Affiliate_Products) คนใช้พิมพ์ส่งคำติชมได้เลยไม่ต้องล็อกอิน Google + แอดมินวางลิงก์ Shopee Affiliate จริงจากหลังบ้านได้ทันที",
-  "notesTh": "v4.1.0: ระบบเช็กระยะพับได้ • ไอคอนพับ ▲/▼ เหมือนกันทุกหัวข้อ • ปรับหน้าแนะนำของแต่งให้เรียบหรูไม่ hard-sell • รองรับหลังบ้าน 2 ทาง (คำติชมไม่ต้องล็อกอิน + ลิงก์ Shopee Affiliate จริง)",
-  "notesEn": "v4.1.0: Collapsible Maintenance card • Unified ▲/▼ collapse indicators everywhere • Refined zero-hard-sell Gear Picks • 2-Way Google Sheet Admin Backend (Zero-login Feedback + Live Affiliate Links)"
+  "releaseNotes": "v4.2.0 Distinct Studio Cockpit Palettes: (1) แยกโทนสีหน้าปัดทั้งแผงจอ 4 สไตล์ชัดเจนในสตูดิโอ: Obsidian น้ำเงินดำ, Night Emerald เขียวมรกต, Daylight ขาวสว่างสู้แดด, Motorsport Red แดงคาร์บอน (เปลี่ยนทั้งพื้นหลัง แถบซ้าย การ์ด และเส้นขอบทันที) • (2) การ์ดขวาแผนที่ 4 แบบแตกต่างกันชัดเจน (โหมดรูป 3:4 + แชท โชว์รูปรถ Zontes สีจริงแม้ยังไม่เพิ่มรูป) • (3) แก้หัวข้อ Popup ต้อนรับหลังอัปเดตเป็น อัปเดตเป็น v4.2.0 สำเร็จแล้ว ✓ ให้ชัดเจนไม่สับสน",
+  "notesTh": "v4.2.0: แยกโทนสีจอ TFT 4 สไตล์ชัดเจนทั้งแผงจอในสตูดิโอ • โชว์รูปรถ Zontes สีจริงในโหมดอัลบั้ม • แก้ข้อความ Popup หลังอัปเดตให้ชัดเจนไม่สับสน",
+  "notesEn": "v4.2.0: 4 genuinely distinct full-cockpit Studio palettes (Obsidian, Night Emerald, Daylight, Motorsport Red) • Zontes bike showcase in default Photo widget • Clear post-update welcome title"
 }
